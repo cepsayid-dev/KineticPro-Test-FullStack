@@ -95,14 +95,6 @@ Use these credentials to test the application:
 - `PUT /api/posts/:id` - Update post (protected)
 - `DELETE /api/posts/:id` - Delete post (protected)
 
-## 🔑 How JWT Authentication Works
-
-1. User registers/logs in → Backend validates credentials
-2. Backend generates JWT token (valid for 7 days)
-3. Token returned to frontend → Stored in localStorage
-4. Token sent with every API request in Authorization header
-5. Backend validates token for protected routes
-6. Logout removes token from localStorage
 
 ## 🔄 Frontend API Integration
 
